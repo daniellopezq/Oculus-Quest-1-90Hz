@@ -1,0 +1,35 @@
+# Never commit device images or Meta's software. See NOTICE.md.
+*.img
+*.bin
+*.apk
+*.apks
+*.zip
+*.7z
+*.tar
+*.tar.gz
+
+# Session artifacts that must not be published
+*.log
+logcat*.txt
+getprop*.txt
+packages*.txt
+partitions*.txt
+by-name*.txt
+df*.txt
+*.png
+*.jpg
+*.jpeg
+
+# Builder output
+accountless/build/
+accountless/work/
+__pycache__/
+*.pyc
+
+# Local tooling
+.venv/
+venv/
+.env
+*.local.md
+.DS_Store
+Thumbs.db
