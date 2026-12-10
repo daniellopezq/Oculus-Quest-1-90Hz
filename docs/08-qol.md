@@ -1,4 +1,4 @@
-# 8. Launchers, streaming and quality-of-life
+# 7. Launchers, streaming and quality-of-life
 
 The 90 Hz and accountless work gets the headset running. This is what makes it
 pleasant, plus a record of what was tried and did not work — so you do not
@@ -161,5 +161,5 @@ that decides whether 90 Hz is even possible for you (see
 
 ## Continue
 
-- [9. Verification](09-verification.md)
-- [10. Troubleshooting](10-troubleshooting.md)
+- [8. Verification](09-verification.md)
+- [9. Troubleshooting](10-troubleshooting.md)

@@ -197,6 +197,6 @@ leaves you on a completely stock headset.
 
 ## Continue
 
-- Verify properly: [5. Verification](06-verification.md)
+- Verify properly: [8. Verification](09-verification.md)
 - Make it accountless: [4. Accountless setup](05-accountless.md)
-- Revert: [7. Reverting](08-revert.md)
+- Revert: [10. Reverting](11-revert.md)

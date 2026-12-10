@@ -1,4 +1,4 @@
-# 7. SteamVR chaperone fallback
+# 6. SteamVR chaperone fallback
 
 Use this **only if** [the real Guardian fix](06-guardian.md) cannot be applied —
 for example a headset where you cannot get root, or one where the flag will not
@@ -139,5 +139,5 @@ is live.
 
 ## Continue
 
-- [9. Verification](09-verification.md)
-- [10. Troubleshooting](10-troubleshooting.md)
+- [8. Verification](09-verification.md)
+- [9. Troubleshooting](10-troubleshooting.md)

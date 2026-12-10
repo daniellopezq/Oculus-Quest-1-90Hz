@@ -145,5 +145,5 @@ install path, and the APK is your responsibility.
 ## Continue
 
 - [5. Guardian setup](06-guardian.md) — required, because you skipped first-run
-- [6. Launchers and quality-of-life](07-qol.md)
-- [7. Verification](08-verification.md)
+- [7. Launchers and quality-of-life](08-qol.md)
+- [8. Verification](09-verification.md)

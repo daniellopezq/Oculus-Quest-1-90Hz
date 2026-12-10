@@ -63,7 +63,7 @@ separate USB devices with two separate interface bindings.
    not the Meta logo, is how you know the fastboot device is up. It needs its
    own driver binding, and in a browser-based tool its own picker grant.
 
-See [Troubleshooting](07-troubleshooting.md#windows-sees-vid_2833pid_0137-but-adb-sees-nothing)
+See [Troubleshooting](10-troubleshooting.md#windows-sees-vid_2833pid_0137-but-adb-sees-nothing)
 for the specific VID/PID trap.
 
 ## Developer Mode and ADB authorization

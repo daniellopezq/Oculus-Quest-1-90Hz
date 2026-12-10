@@ -1,4 +1,4 @@
-# 13. Sources
+# 12. Sources
 
 Every project this depends on, with what each one actually gives you. Nothing
 here is vendored into this repository — see [NOTICE.md](../NOTICE.md).
@@ -96,5 +96,5 @@ open issue behind "the phone app will not pair".
 
 ## Continue
 
-- [12. Reference configuration](12-reference.md)
+- [11. Reference configuration](12-reference.md)
 - [Back to the top](../README.md)

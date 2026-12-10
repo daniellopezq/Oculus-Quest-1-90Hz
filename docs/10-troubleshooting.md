@@ -1,4 +1,4 @@
-# 10. Troubleshooting
+# 9. Troubleshooting
 
 The failures actually hit, in roughly the order they cost time. Each entry says
 what it looks like and what it actually means.
@@ -85,7 +85,7 @@ broke it was never captured. If you hit this, record what you did — it was the
 hardest-won step in the whole build.
 
 What is known to help: the flag plus intent in
-[6. Guardian setup](06-guardian.md), and Guardian's `force_roomscale` debug
+[5. Guardian setup](06-guardian.md), and Guardian's `force_roomscale` debug
 command, which clears a stuck `SYSTEM_SETUP_ACTIVE` even though the boundary it
 creates does not last.
 
@@ -111,7 +111,7 @@ adb shell su -c "cmd wifi force-hi-perf-mode enabled"
 
 If the band is fine, it is bitrate. Target Bandwidth at 220 Mbps is too high for
 this link — start at 120 and raise only while `Stale` stays 0. See
-[8. Quality-of-life](08-qol.md#steamvr--steam-link-settings-that-mattered).
+[7. Quality-of-life](08-qol.md).
 
 ---
 
@@ -150,7 +150,7 @@ or nothing.
 
 ## 90 Hz did not take
 
-Work down [9. Verification](09-verification.md) in order — but the fast triage:
+Work down [8. Verification](09-verification.md) in order — but the fast triage:
 
 | Symptom | Meaning |
 | --- | --- |
@@ -188,7 +188,7 @@ subtly broken APK. See [`accountless/README.md`](../accountless/README.md).
 ## Guardian will not launch
 
 That is not a bug, it is a missing flag. Go to
-[6. Guardian setup](06-guardian.md) — the short version is
+[5. Guardian setup](06-guardian.md) — the short version is
 `first_time_nux_allow_guardian` is still `false`.
 
 Symptom to confirm it: `OverlayGuardianFlow::ParseShellUri IsRequestingActivation() = 0`
@@ -221,5 +221,5 @@ The `q1_steamlink_usb.zip` Magisk module from the patcher project fills this gap
 
 ## Continue
 
-- [11. Reverting](11-revert.md)
-- [12. Reference configuration](12-reference.md)
+- [10. Reverting](11-revert.md)
+- [11. Reference configuration](12-reference.md)

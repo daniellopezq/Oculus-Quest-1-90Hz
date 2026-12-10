@@ -88,7 +88,7 @@ adb pull /sdcard/boot_a_stock.img
 ```
 
 That one file is your entire undo for the kernel half — see
-[7. Reverting](08-revert.md). Keep it somewhere that is not `/sdcard`, because
+[10. Reverting](11-revert.md). Keep it somewhere that is not `/sdcard`, because
 the next factory reset erases it.
 
 Use [`scripts/backup-boot-partition.sh`](../scripts/backup-boot-partition.sh)
@@ -126,7 +126,7 @@ build — and the module aborts rather than half-applying.
 > **Magisk → Superuser → Shell → Grant**. Or avoid `su` entirely and use
 > **Magisk → Modules → Install from storage**, which runs with the app's own
 > already-granted root. See
-> [Troubleshooting](07-troubleshooting.md#the-magisk-superuser-prompt-is-invisible).
+> [Troubleshooting](10-troubleshooting.md#the-magisk-superuser-prompt-is-invisible).
 
 ## Step 5 — Verify
 
@@ -143,7 +143,7 @@ will settle. If it says `panel off, skipping clock resync`, the headset was not
 being worn at boot; the resync runs at boot only, so reboot with the headset on.
 
 Full verification, including proving it is not just a property, is in
-[5. Verification](06-verification.md).
+[8. Verification](09-verification.md).
 
 ## What each piece actually does
 
@@ -196,6 +196,6 @@ These are the honest ones, and they are the reason 3b exists.
 
 ## Continue
 
-- Verify properly: [5. Verification](06-verification.md)
+- Verify properly: [8. Verification](09-verification.md)
 - Make it accountless: [4. Accountless setup](05-accountless.md)
-- Something broke: [6. Troubleshooting](07-troubleshooting.md)
+- Something broke: [9. Troubleshooting](10-troubleshooting.md)

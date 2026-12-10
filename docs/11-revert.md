@@ -1,4 +1,4 @@
-# 11. Reverting
+# 10. Reverting
 
 Three levels, in order of destructiveness. The first one is free and instant, and
 is the reason an A/B device is pleasant to mod.
@@ -103,12 +103,12 @@ There is no supported re-lock. Once unlocked, `ro.boot.verifiedbootstate` stays
 ## Before you sell or give the headset away
 
 ```sh
-# 1. remove modules (level 2), flash stock boot (level 3)
-# 2. wipe user data
+# 10. remove modules (level 2), flash stock boot (level 3)
+# 10. wipe user data
 fastboot erase userdata
 # or: Settings -> factory reset from the headset
 
-# 3. clear the Wi-Fi ADB port if you enabled it
+# 10. clear the Wi-Fi ADB port if you enabled it
 adb shell su -c "setprop persist.adb.tcp.port \"\""
 ```
 
@@ -136,5 +136,5 @@ adb shell su -c "pm clear com.oculus.guardian"
 
 ## Continue
 
-- [12. Reference configuration](12-reference.md)
-- [13. Sources](13-sources.md)
+- [11. Reference configuration](12-reference.md)
+- [12. Sources](13-sources.md)

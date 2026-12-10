@@ -1,4 +1,4 @@
-# 6. Guardian setup after skipping the first-run NUX
+# 5. Guardian setup after skipping the first-run NUX
 
 This is the step that bites everyone who bypasses activation, and the symptom
 does not point at the cause.
@@ -46,10 +46,10 @@ setup flow draws in VR; broadcasting it with the headset on the desk spends the
 intent invisibly.
 
 ```sh
-# 1. allow Guardian to run despite the bypassed first-run setup (persists)
+# 5. allow Guardian to run despite the bypassed first-run setup (persists)
 adb shell su -c "oculuspreferences --setc first_time_nux_allow_guardian true"
 
-# 2. ask the shell to start the room-scale setup flow
+# 5. ask the shell to start the room-scale setup flow
 adb shell su -c "am broadcast \
   -a com.oculus.vrshell.intent.action.GUARDIAN \
   -p com.oculus.vrshell \
@@ -178,7 +178,7 @@ Be honest with yourself about these:
 ## If Guardian cannot be restored
 
 There is a PC-side fallback that draws a boundary inside SteamVR only, with no
-headset involvement: [7. SteamVR chaperone fallback](07-chaperone-fallback.md).
+headset involvement: [6. SteamVR chaperone fallback](07-chaperone-fallback.md).
 It is strictly worse — it gives no warning when you cross it — and it must be
 turned off once the real Guardian works, because it overrides the headset's
 bounds.
@@ -228,5 +228,5 @@ knows how to handle.**
 
 ## Continue
 
-- [7. SteamVR chaperone fallback](07-chaperone-fallback.md)
-- [8. Launchers, streaming and quality-of-life](08-qol.md)
+- [6. SteamVR chaperone fallback](07-chaperone-fallback.md)
+- [7. Launchers, streaming and quality-of-life](08-qol.md)

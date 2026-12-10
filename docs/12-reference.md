@@ -1,4 +1,4 @@
-# 12. Reference configuration
+# 11. Reference configuration
 
 An as-built record of a working headset, so you can compare yours against a known
 good state. Everything here was read off the device or parsed from the images —
@@ -147,4 +147,4 @@ reboot.
 
 ## Continue
 
-- [13. Sources](13-sources.md)
+- [12. Sources](13-sources.md)

@@ -1,4 +1,4 @@
-# 9. Verification
+# 8. Verification
 
 The point of this section is to distinguish **"a property says 90"** from
 **"the panel is actually running at 90 and you are seeing unique frames"**.
@@ -129,7 +129,7 @@ adb shell su -c "oculuspreferences --getc first_time_nux_guardian_setup_complete
 ```
 
 Both `true`. Then the mode query in
-[6. Guardian setup](06-guardian.md#verify-it-worked) — `"mode":"room_scale"` and
+[5. Guardian setup](06-guardian.md) — `"mode":"room_scale"` and
 flags `SYSTEM_ROOM_SCALE_ACTIVE, SYSTEM_GUARDIAN_VALID`.
 
 Indirect confirmation from PCVR: SteamVR's play area should match the room you
@@ -152,7 +152,7 @@ adb shell getprop ro.boot.slot_suffix       # _b = 90 Hz slot in the tested setu
 | `su` | not found | root + all modules |
 
 `/data` is shared between slots, which is why the accountless setup survives a
-trip to stock and back. See [11. Reverting](11-revert.md).
+trip to stock and back. See [10. Reverting](11-revert.md).
 
 ## Quick one-liner
 
@@ -167,5 +167,5 @@ Two lines, one mode. Anything else, work down the list above.
 
 ## Continue
 
-- [10. Troubleshooting](10-troubleshooting.md)
-- [11. Reverting](11-revert.md)
+- [9. Troubleshooting](10-troubleshooting.md)
+- [10. Reverting](11-revert.md)

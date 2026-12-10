@@ -30,7 +30,7 @@ mirrors.
 ## Attribution
 
 None of this work would exist without the following. See
-[docs/09-sources.md](docs/09-sources.md) for links and what each provides.
+[docs/13-sources.md](docs/13-sources.md) for links and what each provides.
 
 - **Juspertinry** — the 90 Hz boot image and the `vd90hz` Magisk module that
   this guide's primary path is built on.
